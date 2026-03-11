@@ -1,0 +1,17 @@
+# Variáveis de ambiente (nunca subir no GitHub)
+.env
+
+# Índice do ChromaDB gerado localmente
+text_index/
+
+# PDF do projeto
+*.pdf
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
